@@ -1,0 +1,14 @@
+git clone (Url) + contraseña si es necesario -----> Para traer el contenido de un repositorio a tu maquina local
+git log                                      -----> Para listar los commits hechos con sus id's
+git show id commit                           -----> Muestra los cambios realizados en ese commit (puede mostrar mas cosas como tags)
+git diff arg1 arg2                           -----> Muestra diferencias (pueden ser ramas, commits, etc)
+git branch                                   -----> Permite crear, enumerar y eliminar ramas, así como cambiar sus nombres
+                       ---> -a = enumerar ramas ; 
+git checkout                                 -----> Para intercambiar entre ramas
+git tag                                      -----> Para mostrar las tags del repositorio
+git add                                      -----> Para añadir cambios, archivos, etc  
+                      ---> -f nombreArchivo = añadir un archivo ; . = para añadir muchos cambios 
+git commit -m "mensaje"                      -----> Para confirmar los cambios e insertarlos al repositorio
+git push                                     -----> Para subir los cambios al repositorio
+                      ---> -u origin "rama" = seleccionar especidicamente a que rama se subiran los cambios
+
