@@ -3,8 +3,11 @@ git log                                      -----> Para listar los commits hech
 git show id commit                           -----> Muestra los cambios realizados en ese commit (puede mostrar mas cosas como tags)
 git diff arg1 arg2                           -----> Muestra diferencias (pueden ser ramas, commits, etc)
 git branch                                   -----> Permite crear, enumerar y eliminar ramas, así como cambiar sus nombres
-                       ---> -a = enumerar ramas ; 
-git checkout                                 -----> Para intercambiar entre ramas
+                       ---> -a = enumerar ramas remotas y locales -l solo locales ;
+                       ---> -m = renombrar ramas
+                       ---> -d/D = eliminar ramas
+                       ---> -b/c + nombre_rama = Crea ramas y muevete a ellas (b usa checkout y c usa switch)   
+git checkout                                 -----> Para intercambiar entre ramas, tambien intercambia entre versiones 
 git tag                                      -----> Para mostrar las tags del repositorio
 git add                                      -----> Para añadir cambios, archivos, etc  
                       ---> -f nombreArchivo = añadir un archivo ; . = para añadir muchos cambios 
